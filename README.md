@@ -51,9 +51,9 @@ The main focus of this session was to understand how Git helps developers manage
 ## Tools Used
 
 - Git
-- GitHub / GitLab
+- GitHub 
 - Visual Studio Code
-- Command Line / Git Bash
+- Git Bash
 
 ## Purpose
 
